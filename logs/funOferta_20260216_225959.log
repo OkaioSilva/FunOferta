@@ -1,0 +1,7 @@
+[2026-02-16 23:00:00] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 23:00:00] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 23:00:00] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 23:00:00] INFO     | funOferta | ✅ Modo produção habilitado
+[2026-02-16 23:00:03] CRITICAL | funOferta | ❌ Usuário não autorizado. Execute: py -3 oferta.py para fazer login.
+[2026-02-16 23:00:03] CRITICAL | funOferta | ❌ Erro conectando ao Telegram: Autenticação Telegram necessária
+[2026-02-16 23:00:03] CRITICAL | funOferta | ❌ Erro crítico: Autenticação Telegram necessária

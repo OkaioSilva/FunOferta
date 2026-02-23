@@ -1,0 +1,200 @@
+[2026-02-16 23:26:46] INFO     | funOferta | ============================================================
+[2026-02-16 23:26:46] INFO     | funOferta | 🎯 FUNOFERTA - SISTEMA COMPLETO
+[2026-02-16 23:26:46] INFO     | funOferta | ============================================================
+[2026-02-16 23:26:46] INFO     | funOferta | Iniciado em: 2026-02-16 23:26:46
+[2026-02-16 23:26:46] INFO     | funOferta | 
+[2026-02-16 23:26:46] INFO     | funOferta | Componentes:
+[2026-02-16 23:26:46] INFO     | funOferta |   1. 📖 Pipeline: Lê canais e envia ofertas para aprovação
+[2026-02-16 23:26:46] INFO     | funOferta |   2. 👂 Listener: Aguarda respostas com links de afiliado
+[2026-02-16 23:26:46] INFO     | funOferta | 
+[2026-02-16 23:26:46] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 23:26:46] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 23:26:46] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 23:26:46] INFO     | funOferta | ✅ Modo produção habilitado
+[2026-02-16 23:26:46] INFO     | funOferta | 🔐 Conectando ao Telegram...
+[2026-02-16 23:26:51] INFO     | funOferta | 🔑 Primeira execução detectada - Iniciando login interativo...
+[2026-02-16 23:26:51] INFO     | funOferta | 📱 Escaneie o código QR ou faça login normalmente no Telegram
+[2026-02-16 23:27:44] INFO     | funOferta | ✅ Conectado e autorizado no Telegram
+[2026-02-16 23:27:44] INFO     | funOferta | 🟢 Todas as validações passaram! Iniciando pipeline...
+[2026-02-16 23:27:45] INFO     | funOferta | 👤 Autenticado como: OsilvaKaio
+[2026-02-16 23:27:45] INFO     | funOferta | 📁 Grupo de trabalho: -5270345555
+[2026-02-16 23:27:45] INFO     | funOferta | 👂 Iniciando listener do grupo privado em background...
+[2026-02-16 23:27:46] INFO     | funOferta | 👂 Iniciando listener em nova thread...
+[2026-02-16 23:27:46] ERROR    | funOferta | ❌ Erro no listener: There is no current event loop in thread 'Thread-1 (run_listener)'.
+[2026-02-16 23:27:48] INFO     | funOferta | 🚀 Iniciando pipeline principal...
+[2026-02-16 23:27:48] INFO     | funOferta | [2026-02-16 23:27:48.415901] Iniciando leitura dos canais...
+[2026-02-16 23:27:48] DEBUG    | funOferta | ✓ Cliente Telegram já estava conectado
+[2026-02-16 23:27:48] INFO     | funOferta | 📖 Iniciando leitura de 4 canal(ais)
+[2026-02-16 23:27:48] DEBUG    | funOferta | Resolvendo canal: -1676291214
+[2026-02-16 23:27:49] INFO     | funOferta | 📖 Lendo canal: -1676291214
+[2026-02-16 23:27:51] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-17_00-01-16 (4).jpg
+[2026-02-16 23:27:53] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_23-03-19 (6).jpg
+[2026-02-16 23:27:54] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_22-03-01 (7).jpg
+[2026-02-16 23:27:55] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_21-05-25 (7).jpg
+[2026-02-16 23:27:56] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_20-03-53 (7).jpg
+[2026-02-16 23:27:57] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_19-29-39 (7).jpg
+[2026-02-16 23:27:58] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_19-01-54 (7).jpg
+[2026-02-16 23:28:00] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_18-00-26 (7).jpg
+[2026-02-16 23:28:01] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_17-01-22 (7).jpg
+[2026-02-16 23:28:01] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_16-02-00 (7).jpg
+[2026-02-16 23:28:01] DEBUG    | funOferta | Resolvendo canal: -1184851880
+[2026-02-16 23:28:03] INFO     | funOferta | 📖 Lendo canal: -1184851880
+[2026-02-16 23:28:05] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-18-20 (7).jpg
+[2026-02-16 23:28:08] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-16-27 (7).jpg
+[2026-02-16 23:28:09] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-14-38 (7).jpg
+[2026-02-16 23:28:10] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-12-41 (7).jpg
+[2026-02-16 23:28:12] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-11-01 (7).jpg
+[2026-02-16 23:28:13] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-00-48 (7).jpg
+[2026-02-16 23:28:14] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_21-55-14 (7).jpg
+[2026-02-16 23:28:15] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_21-53-41 (7).jpg
+[2026-02-16 23:28:18] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_20-14-36 (7).jpg
+[2026-02-16 23:28:20] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_20-12-22 (7).jpg
+[2026-02-16 23:28:20] DEBUG    | funOferta | Resolvendo canal: -1455644663
+[2026-02-16 23:28:21] INFO     | funOferta | 📖 Lendo canal: -1455644663
+[2026-02-16 23:28:22] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_23-55-44 (5).jpg
+[2026-02-16 23:28:24] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_21-01-02 (7).jpg
+[2026-02-16 23:28:25] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_14-35-32 (7).jpg
+[2026-02-16 23:28:26] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_14-01-30 (7).jpg
+[2026-02-16 23:28:27] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_12-47-16 (7).jpg
+[2026-02-16 23:28:35] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_12-28-40 (7).jpg
+[2026-02-16 23:28:37] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_12-22-44 (7).jpg
+[2026-02-16 23:28:39] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_12-19-54 (7).jpg
+[2026-02-16 23:28:41] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_03-31-49 (7).jpg
+[2026-02-16 23:28:42] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_03-12-09 (7).jpg
+[2026-02-16 23:28:42] DEBUG    | funOferta | Resolvendo canal: -1686905299
+[2026-02-16 23:28:43] INFO     | funOferta | 📖 Lendo canal: -1686905299
+[2026-02-16 23:28:44] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_15-21-57 (7).jpg
+[2026-02-16 23:28:46] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_15-21-33 (7).jpg
+[2026-02-16 23:28:47] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_15-19-22 (6).jpg
+[2026-02-16 23:28:48] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_14-50-54 (6).jpg
+[2026-02-16 23:28:49] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_13-39-27 (6).jpg
+[2026-02-16 23:28:50] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_13-24-54 (6).jpg
+[2026-02-16 23:28:52] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_12-19-40 (6).jpg
+[2026-02-16 23:28:52] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-15_19-50-07 (6).jpg
+[2026-02-16 23:28:54] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-15_19-22-20 (6).jpg
+[2026-02-16 23:28:55] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-15_19-21-52 (6).jpg
+[2026-02-16 23:28:55] INFO     | funOferta | 📖 Leitura concluída: 40 mensagem(ens) coletada(s)
+[2026-02-16 23:28:55] INFO     | funOferta | 📨 Encontradas 40 mensagens
+[2026-02-16 23:28:55] INFO     | funOferta | 🎁 Encontradas 40 ofertas com links
+[2026-02-16 23:29:00] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1587
+[2026-02-16 23:29:00] INFO     | funOferta | 📤 Oferta enviada para grupo privado: e2b391b2-1656-4167-971b-14116a9c6639
+[2026-02-16 23:29:00] INFO     | funOferta | ✅ Oferta e2b391b2-1656-4167-971b-14116a9c6639 processada com sucesso
+[2026-02-16 23:29:03] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1588
+[2026-02-16 23:29:03] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 80187d8a-b4f9-4d88-85a1-6ebc33cd1a03
+[2026-02-16 23:29:03] INFO     | funOferta | ✅ Oferta 80187d8a-b4f9-4d88-85a1-6ebc33cd1a03 processada com sucesso
+[2026-02-16 23:29:05] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1589
+[2026-02-16 23:29:05] INFO     | funOferta | 📤 Oferta enviada para grupo privado: eb12172a-e742-429a-8c6c-ddf01c7e6f3d
+[2026-02-16 23:29:05] INFO     | funOferta | ✅ Oferta eb12172a-e742-429a-8c6c-ddf01c7e6f3d processada com sucesso
+[2026-02-16 23:29:07] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1590
+[2026-02-16 23:29:07] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 92f599e7-6648-4ffc-a03a-48cac2a0eb4b
+[2026-02-16 23:29:07] INFO     | funOferta | ✅ Oferta 92f599e7-6648-4ffc-a03a-48cac2a0eb4b processada com sucesso
+[2026-02-16 23:29:09] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1591
+[2026-02-16 23:29:09] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 1e4b9954-f768-4af8-8f4f-16fe67810f82
+[2026-02-16 23:29:09] INFO     | funOferta | ✅ Oferta 1e4b9954-f768-4af8-8f4f-16fe67810f82 processada com sucesso
+[2026-02-16 23:29:11] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1592
+[2026-02-16 23:29:11] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 6325c16a-8b72-4dba-b752-fb7da924f4dc
+[2026-02-16 23:29:11] INFO     | funOferta | ✅ Oferta 6325c16a-8b72-4dba-b752-fb7da924f4dc processada com sucesso
+[2026-02-16 23:29:12] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1593
+[2026-02-16 23:29:12] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 2b61c4c6-f6af-4e52-ac84-3ca0c96b3da9
+[2026-02-16 23:29:12] INFO     | funOferta | ✅ Oferta 2b61c4c6-f6af-4e52-ac84-3ca0c96b3da9 processada com sucesso
+[2026-02-16 23:29:14] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1594
+[2026-02-16 23:29:14] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 4a2eb53a-b70b-4e4b-9941-43aef529aa3c
+[2026-02-16 23:29:14] INFO     | funOferta | ✅ Oferta 4a2eb53a-b70b-4e4b-9941-43aef529aa3c processada com sucesso
+[2026-02-16 23:29:16] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1595
+[2026-02-16 23:29:16] INFO     | funOferta | 📤 Oferta enviada para grupo privado: f6174000-82aa-44a1-b5e4-d2ce002fe8de
+[2026-02-16 23:29:16] INFO     | funOferta | ✅ Oferta f6174000-82aa-44a1-b5e4-d2ce002fe8de processada com sucesso
+[2026-02-16 23:29:17] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1596
+[2026-02-16 23:29:17] INFO     | funOferta | 📤 Oferta enviada para grupo privado: f6ca39a5-3b95-4603-8668-e62800d23966
+[2026-02-16 23:29:17] INFO     | funOferta | ✅ Oferta f6ca39a5-3b95-4603-8668-e62800d23966 processada com sucesso
+[2026-02-16 23:29:19] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1597
+[2026-02-16 23:29:19] INFO     | funOferta | 📤 Oferta enviada para grupo privado: ad880343-f75f-477f-999b-020b5cb84d37
+[2026-02-16 23:29:19] INFO     | funOferta | ✅ Oferta ad880343-f75f-477f-999b-020b5cb84d37 processada com sucesso
+[2026-02-16 23:29:22] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1598
+[2026-02-16 23:29:22] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 1dc43c1e-4727-4e24-8dd7-5fe3fe2a6fc8
+[2026-02-16 23:29:22] INFO     | funOferta | ✅ Oferta 1dc43c1e-4727-4e24-8dd7-5fe3fe2a6fc8 processada com sucesso
+[2026-02-16 23:29:24] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1599
+[2026-02-16 23:29:24] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 6c8487a6-d456-48e0-9b57-0b41be59ff9b
+[2026-02-16 23:29:24] INFO     | funOferta | ✅ Oferta 6c8487a6-d456-48e0-9b57-0b41be59ff9b processada com sucesso
+[2026-02-16 23:29:26] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1600
+[2026-02-16 23:29:26] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 1fad234c-ea43-45c4-8091-ebd43ebb22bd
+[2026-02-16 23:29:26] INFO     | funOferta | ✅ Oferta 1fad234c-ea43-45c4-8091-ebd43ebb22bd processada com sucesso
+[2026-02-16 23:29:28] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1601
+[2026-02-16 23:29:28] INFO     | funOferta | 📤 Oferta enviada para grupo privado: f38f6ef5-2dfb-4298-832b-57c501fb3b1a
+[2026-02-16 23:29:28] INFO     | funOferta | ✅ Oferta f38f6ef5-2dfb-4298-832b-57c501fb3b1a processada com sucesso
+[2026-02-16 23:29:29] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1602
+[2026-02-16 23:29:29] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 46ed6a3a-fc5a-476b-8a28-fe666091f576
+[2026-02-16 23:29:29] INFO     | funOferta | ✅ Oferta 46ed6a3a-fc5a-476b-8a28-fe666091f576 processada com sucesso
+[2026-02-16 23:29:31] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1603
+[2026-02-16 23:29:31] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 8cc63a3b-5890-41e2-ae95-8a8b8f183af4
+[2026-02-16 23:29:31] INFO     | funOferta | ✅ Oferta 8cc63a3b-5890-41e2-ae95-8a8b8f183af4 processada com sucesso
+[2026-02-16 23:29:33] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1604
+[2026-02-16 23:29:33] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 8db863cf-7b8f-426c-8368-e12a5028874b
+[2026-02-16 23:29:33] INFO     | funOferta | ✅ Oferta 8db863cf-7b8f-426c-8368-e12a5028874b processada com sucesso
+[2026-02-16 23:29:35] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1605
+[2026-02-16 23:29:35] INFO     | funOferta | 📤 Oferta enviada para grupo privado: c40aa876-220e-4bbd-938f-ace6f7d26d0d
+[2026-02-16 23:29:35] INFO     | funOferta | ✅ Oferta c40aa876-220e-4bbd-938f-ace6f7d26d0d processada com sucesso
+[2026-02-16 23:29:37] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1606
+[2026-02-16 23:29:37] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 717aa75e-3912-4a50-9ab6-f590e72cc817
+[2026-02-16 23:29:37] INFO     | funOferta | ✅ Oferta 717aa75e-3912-4a50-9ab6-f590e72cc817 processada com sucesso
+[2026-02-16 23:29:38] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1607
+[2026-02-16 23:29:38] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 5ba85fa2-5e5c-438e-bc8a-c74b7952f5a7
+[2026-02-16 23:29:38] INFO     | funOferta | ✅ Oferta 5ba85fa2-5e5c-438e-bc8a-c74b7952f5a7 processada com sucesso
+[2026-02-16 23:29:40] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1608
+[2026-02-16 23:29:40] INFO     | funOferta | 📤 Oferta enviada para grupo privado: d0f4e142-8545-47b4-b6a6-0ba7022b16e6
+[2026-02-16 23:29:40] INFO     | funOferta | ✅ Oferta d0f4e142-8545-47b4-b6a6-0ba7022b16e6 processada com sucesso
+[2026-02-16 23:29:42] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1609
+[2026-02-16 23:29:42] INFO     | funOferta | 📤 Oferta enviada para grupo privado: d93d178f-4017-447b-915f-722c2c413a5e
+[2026-02-16 23:29:42] INFO     | funOferta | ✅ Oferta d93d178f-4017-447b-915f-722c2c413a5e processada com sucesso
+[2026-02-16 23:29:43] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1610
+[2026-02-16 23:29:43] INFO     | funOferta | 📤 Oferta enviada para grupo privado: e217cb11-c955-4308-ba35-b5ccfc3a035a
+[2026-02-16 23:29:43] INFO     | funOferta | ✅ Oferta e217cb11-c955-4308-ba35-b5ccfc3a035a processada com sucesso
+[2026-02-16 23:29:45] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1611
+[2026-02-16 23:29:45] INFO     | funOferta | 📤 Oferta enviada para grupo privado: ae468198-bc51-4a41-b791-cafd2e25109e
+[2026-02-16 23:29:45] INFO     | funOferta | ✅ Oferta ae468198-bc51-4a41-b791-cafd2e25109e processada com sucesso
+[2026-02-16 23:29:46] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1612
+[2026-02-16 23:29:46] INFO     | funOferta | 📤 Oferta enviada para grupo privado: e64013b1-4610-430d-b4fe-a44140dd70a0
+[2026-02-16 23:29:46] INFO     | funOferta | ✅ Oferta e64013b1-4610-430d-b4fe-a44140dd70a0 processada com sucesso
+[2026-02-16 23:29:48] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1613
+[2026-02-16 23:29:48] INFO     | funOferta | 📤 Oferta enviada para grupo privado: c7e99e4d-292f-4e5f-9f0f-0d85f471812f
+[2026-02-16 23:29:48] INFO     | funOferta | ✅ Oferta c7e99e4d-292f-4e5f-9f0f-0d85f471812f processada com sucesso
+[2026-02-16 23:29:50] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1614
+[2026-02-16 23:29:50] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 9dbbe55c-11f4-437e-abd1-07863a963948
+[2026-02-16 23:29:50] INFO     | funOferta | ✅ Oferta 9dbbe55c-11f4-437e-abd1-07863a963948 processada com sucesso
+[2026-02-16 23:29:51] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1615
+[2026-02-16 23:29:51] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 8b6d2fd7-ed52-4087-8a7f-01ec39211177
+[2026-02-16 23:29:51] INFO     | funOferta | ✅ Oferta 8b6d2fd7-ed52-4087-8a7f-01ec39211177 processada com sucesso
+[2026-02-16 23:29:53] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1616
+[2026-02-16 23:29:53] INFO     | funOferta | 📤 Oferta enviada para grupo privado: fec120ec-233f-438c-9c49-118bae01ec2a
+[2026-02-16 23:29:53] INFO     | funOferta | ✅ Oferta fec120ec-233f-438c-9c49-118bae01ec2a processada com sucesso
+[2026-02-16 23:29:55] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1617
+[2026-02-16 23:29:55] INFO     | funOferta | 📤 Oferta enviada para grupo privado: b20bde49-1f36-4fe9-91b0-4dedaea02e4d
+[2026-02-16 23:29:55] INFO     | funOferta | ✅ Oferta b20bde49-1f36-4fe9-91b0-4dedaea02e4d processada com sucesso
+[2026-02-16 23:29:56] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1618
+[2026-02-16 23:29:56] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 89fab70a-6bc1-486c-9ed6-a742e432e8ed
+[2026-02-16 23:29:56] INFO     | funOferta | ✅ Oferta 89fab70a-6bc1-486c-9ed6-a742e432e8ed processada com sucesso
+[2026-02-16 23:29:58] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1619
+[2026-02-16 23:29:58] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 1ccab2bf-fda2-4b99-934d-325306cb0664
+[2026-02-16 23:29:58] INFO     | funOferta | ✅ Oferta 1ccab2bf-fda2-4b99-934d-325306cb0664 processada com sucesso
+[2026-02-16 23:30:00] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1620
+[2026-02-16 23:30:00] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 3f2b513c-0e9b-4282-b023-fcfa993a9d5f
+[2026-02-16 23:30:00] INFO     | funOferta | ✅ Oferta 3f2b513c-0e9b-4282-b023-fcfa993a9d5f processada com sucesso
+[2026-02-16 23:30:01] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1621
+[2026-02-16 23:30:01] INFO     | funOferta | 📤 Oferta enviada para grupo privado: fd0dab5c-f3d5-4bb5-8443-d9b52581ba49
+[2026-02-16 23:30:01] INFO     | funOferta | ✅ Oferta fd0dab5c-f3d5-4bb5-8443-d9b52581ba49 processada com sucesso
+[2026-02-16 23:30:03] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1622
+[2026-02-16 23:30:03] INFO     | funOferta | 📤 Oferta enviada para grupo privado: d9776d8a-3b31-42e3-895e-6e47ab82b0ef
+[2026-02-16 23:30:03] INFO     | funOferta | ✅ Oferta d9776d8a-3b31-42e3-895e-6e47ab82b0ef processada com sucesso
+[2026-02-16 23:30:05] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1623
+[2026-02-16 23:30:05] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 630157f5-b824-4836-b9d2-1653d5d59235
+[2026-02-16 23:30:05] INFO     | funOferta | ✅ Oferta 630157f5-b824-4836-b9d2-1653d5d59235 processada com sucesso
+[2026-02-16 23:30:06] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1624
+[2026-02-16 23:30:06] INFO     | funOferta | 📤 Oferta enviada para grupo privado: e11dc368-6da0-44ea-9e79-8665cbbe6096
+[2026-02-16 23:30:06] INFO     | funOferta | ✅ Oferta e11dc368-6da0-44ea-9e79-8665cbbe6096 processada com sucesso
+[2026-02-16 23:30:09] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1625
+[2026-02-16 23:30:09] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 94203682-06e0-462d-8f36-1ea13f6f199b
+[2026-02-16 23:30:09] INFO     | funOferta | ✅ Oferta 94203682-06e0-462d-8f36-1ea13f6f199b processada com sucesso
+[2026-02-16 23:30:10] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1626
+[2026-02-16 23:30:10] INFO     | funOferta | 📤 Oferta enviada para grupo privado: a8a84181-535a-4a91-8362-35990bb43781
+[2026-02-16 23:30:10] INFO     | funOferta | ✅ Oferta a8a84181-535a-4a91-8362-35990bb43781 processada com sucesso
+[2026-02-16 23:30:10] INFO     | funOferta | ⏸️ Pipeline concluído. Listener permanece ativo...
+[2026-02-16 23:41:42] INFO     | funOferta | 🛑 Sistema interrompido pelo usuário

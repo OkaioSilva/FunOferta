@@ -1,0 +1,11 @@
+[2026-02-16 22:29:20] INFO     | funOferta | ============================================================
+[2026-02-16 22:29:20] INFO     | funOferta | 🎯 FUNOFERTA - SISTEMA COMPLETO
+[2026-02-16 22:29:20] INFO     | funOferta | ============================================================
+[2026-02-16 22:29:20] INFO     | funOferta | Iniciado em: 2026-02-16 22:29:20
+[2026-02-16 22:29:20] INFO     | funOferta | 
+[2026-02-16 22:29:20] INFO     | funOferta | Componentes:
+[2026-02-16 22:29:20] INFO     | funOferta |   1. 📖 Pipeline: Lê canais e envia ofertas para aprovação
+[2026-02-16 22:29:20] INFO     | funOferta |   2. 👂 Listener: Aguarda respostas com links de afiliado
+[2026-02-16 22:29:20] INFO     | funOferta | 
+[2026-02-16 22:29:26] ERROR    | funOferta | ❌ Erro no sistema: database is locked
+[2026-02-16 22:29:26] ERROR    | funOferta | ❌ Erro crítico: database is locked

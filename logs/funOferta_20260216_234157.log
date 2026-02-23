@@ -1,0 +1,18 @@
+[2026-02-16 23:41:57] INFO     | funOferta | ============================================================
+[2026-02-16 23:41:57] INFO     | funOferta | 🎯 FUNOFERTA - SISTEMA COMPLETO
+[2026-02-16 23:41:57] INFO     | funOferta | ============================================================
+[2026-02-16 23:41:57] INFO     | funOferta | Iniciado em: 2026-02-16 23:41:57
+[2026-02-16 23:41:57] INFO     | funOferta | 
+[2026-02-16 23:41:57] INFO     | funOferta | Componentes:
+[2026-02-16 23:41:57] INFO     | funOferta |   1. 📖 Pipeline: Lê canais e envia ofertas para aprovação
+[2026-02-16 23:41:57] INFO     | funOferta |   2. 👂 Listener: Aguarda respostas com links de afiliado
+[2026-02-16 23:41:57] INFO     | funOferta | 
+[2026-02-16 23:41:57] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 23:41:57] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 23:41:57] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 23:41:57] INFO     | funOferta | ✅ Modo produção habilitado
+[2026-02-16 23:41:57] INFO     | funOferta | 🔐 Conectando ao Telegram...
+[2026-02-16 23:42:02] CRITICAL | funOferta | ❌ Erro conectando ao Telegram: database is locked
+[2026-02-16 23:42:02] ERROR    | funOferta | ❌ Erro no sistema (tentativa 1/3): database is locked
+[2026-02-16 23:42:02] WARNING  | funOferta | ⏳ Reconectando em 5 segundos...
+[2026-02-16 23:42:03] INFO     | funOferta | 🛑 Sistema interrompido pelo usuário

@@ -1,0 +1,30 @@
+[2026-02-16 22:52:52] INFO     | funOferta | ============================================================
+[2026-02-16 22:52:52] INFO     | funOferta | 🎯 FUNOFERTA - SISTEMA COMPLETO
+[2026-02-16 22:52:52] INFO     | funOferta | ============================================================
+[2026-02-16 22:52:52] INFO     | funOferta | Iniciado em: 2026-02-16 22:52:52
+[2026-02-16 22:52:52] INFO     | funOferta | 
+[2026-02-16 22:52:52] INFO     | funOferta | Componentes:
+[2026-02-16 22:52:52] INFO     | funOferta |   1. 📖 Pipeline: Lê canais e envia ofertas para aprovação
+[2026-02-16 22:52:52] INFO     | funOferta |   2. 👂 Listener: Aguarda respostas com links de afiliado
+[2026-02-16 22:52:52] INFO     | funOferta | 
+[2026-02-16 22:52:52] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 22:52:52] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 22:52:52] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 22:52:52] WARNING  | funOferta | ⚠️ MODO DRY-RUN HABILITADO - Nenhuma mensagem será enviada ao Telegram
+[2026-02-16 22:52:58] CRITICAL | funOferta | ❌ Erro conectando ao Telegram: database is locked
+[2026-02-16 22:52:58] ERROR    | funOferta | ❌ Erro no sistema (tentativa 1/3): database is locked
+[2026-02-16 22:52:58] WARNING  | funOferta | ⏳ Reconectando em 5 segundos...
+[2026-02-16 22:53:08] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 22:53:08] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 22:53:08] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 22:53:08] WARNING  | funOferta | ⚠️ MODO DRY-RUN HABILITADO - Nenhuma mensagem será enviada ao Telegram
+[2026-02-16 22:53:14] CRITICAL | funOferta | ❌ Erro conectando ao Telegram: database is locked
+[2026-02-16 22:53:14] ERROR    | funOferta | ❌ Erro no sistema (tentativa 2/3): database is locked
+[2026-02-16 22:53:14] WARNING  | funOferta | ⏳ Reconectando em 5 segundos...
+[2026-02-16 22:53:25] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 22:53:25] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 22:53:25] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 22:53:25] WARNING  | funOferta | ⚠️ MODO DRY-RUN HABILITADO - Nenhuma mensagem será enviada ao Telegram
+[2026-02-16 22:53:31] CRITICAL | funOferta | ❌ Erro conectando ao Telegram: database is locked
+[2026-02-16 22:53:31] ERROR    | funOferta | ❌ Erro no sistema (tentativa 3/3): database is locked
+[2026-02-16 22:53:31] ERROR    | funOferta | ❌ Erro crítico: database is locked

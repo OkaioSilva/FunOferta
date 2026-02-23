@@ -1,0 +1,63 @@
+[2026-02-16 22:15:47] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 22:15:47] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 22:15:47] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 22:15:47] INFO     | funOferta | ✅ Modo produção habilitado
+[2026-02-16 22:15:51] INFO     | funOferta | ✅ Conectado e autorizado no Telegram
+[2026-02-16 22:15:51] INFO     | funOferta | 🟢 Todas as validações passaram! Iniciando pipeline...
+[2026-02-16 22:15:51] INFO     | funOferta | [2026-02-16 22:15:51.492917] Iniciando leitura dos canais...
+[2026-02-16 22:15:51] DEBUG    | funOferta | ✓ Cliente Telegram já estava conectado
+[2026-02-16 22:15:51] INFO     | funOferta | 📖 Iniciando leitura de 4 canal(ais)
+[2026-02-16 22:15:51] DEBUG    | funOferta | Resolvendo canal: -1676291214
+[2026-02-16 22:15:52] INFO     | funOferta | 📖 Lendo canal: -1676291214
+[2026-02-16 22:15:54] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-17_00-01-16 (1).jpg
+[2026-02-16 22:15:55] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_23-03-19 (3).jpg
+[2026-02-16 22:15:56] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_22-03-01 (4).jpg
+[2026-02-16 22:15:57] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_21-05-25 (4).jpg
+[2026-02-16 22:15:58] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_20-03-53 (4).jpg
+[2026-02-16 22:15:59] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_19-29-39 (4).jpg
+[2026-02-16 22:16:01] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_19-01-54 (4).jpg
+[2026-02-16 22:16:02] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_18-00-26 (4).jpg
+[2026-02-16 22:16:03] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_17-01-22 (4).jpg
+[2026-02-16 22:16:04] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_16-02-00 (4).jpg
+[2026-02-16 22:16:04] DEBUG    | funOferta | Resolvendo canal: -1184851880
+[2026-02-16 22:16:05] INFO     | funOferta | 📖 Lendo canal: -1184851880
+[2026-02-16 22:16:08] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-18-20 (4).jpg
+[2026-02-16 22:16:10] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-16-27 (4).jpg
+[2026-02-16 22:16:12] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-14-38 (4).jpg
+[2026-02-16 22:16:13] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-12-41 (4).jpg
+[2026-02-16 22:16:15] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-11-01 (4).jpg
+[2026-02-16 22:16:16] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_22-00-48 (4).jpg
+[2026-02-16 22:16:18] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_21-55-14 (4).jpg
+[2026-02-16 22:16:20] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_21-53-41 (4).jpg
+[2026-02-16 22:16:22] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_20-14-36 (4).jpg
+[2026-02-16 22:16:24] DEBUG    | funOferta | 📥 Downloadada mídia para -1184851880: temp\photo_2026-02-16_20-12-22 (4).jpg
+[2026-02-16 22:16:24] DEBUG    | funOferta | Resolvendo canal: -1455644663
+[2026-02-16 22:16:25] INFO     | funOferta | 📖 Lendo canal: -1455644663
+[2026-02-16 22:16:27] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_23-55-44 (2).jpg
+[2026-02-16 22:16:28] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_21-01-02 (4).jpg
+[2026-02-16 22:16:29] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_14-35-32 (4).jpg
+[2026-02-16 22:16:30] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_14-01-30 (4).jpg
+[2026-02-16 22:16:31] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_12-47-16 (4).jpg
+[2026-02-16 22:16:33] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_12-28-40 (4).jpg
+[2026-02-16 22:16:34] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_12-22-44 (4).jpg
+[2026-02-16 22:16:35] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_12-19-54 (4).jpg
+[2026-02-16 22:16:36] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_03-31-49 (4).jpg
+[2026-02-16 22:16:37] DEBUG    | funOferta | 📥 Downloadada mídia para -1455644663: temp\photo_2026-02-16_03-12-09 (4).jpg
+[2026-02-16 22:16:37] DEBUG    | funOferta | Resolvendo canal: -1686905299
+[2026-02-16 22:16:38] INFO     | funOferta | 📖 Lendo canal: -1686905299
+[2026-02-16 22:16:40] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_15-21-57 (4).jpg
+[2026-02-16 22:16:41] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_15-21-33 (4).jpg
+[2026-02-16 22:16:42] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_15-19-22 (3).jpg
+[2026-02-16 22:16:43] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_14-50-54 (3).jpg
+[2026-02-16 22:16:44] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_13-39-27 (3).jpg
+[2026-02-16 22:16:45] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_13-24-54 (3).jpg
+[2026-02-16 22:16:46] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-16_12-19-40 (3).jpg
+[2026-02-16 22:16:47] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-15_19-50-07 (3).jpg
+[2026-02-16 22:16:49] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-15_19-22-20 (3).jpg
+[2026-02-16 22:16:50] DEBUG    | funOferta | 📥 Downloadada mídia para -1686905299: temp\photo_2026-02-15_19-21-52 (3).jpg
+[2026-02-16 22:16:50] INFO     | funOferta | 📖 Leitura concluída: 40 mensagem(ens) coletada(s)
+[2026-02-16 22:16:50] INFO     | funOferta | 📨 Encontradas 40 mensagens
+[2026-02-16 22:16:50] INFO     | funOferta | 🎁 Encontradas 40 ofertas com links
+[2026-02-16 22:16:55] DEBUG    | funOferta | Mensagem com mídia enviada: ID=1500
+[2026-02-16 22:16:55] INFO     | funOferta | 📤 Oferta enviada para grupo privado: 662ea0ef-2226-4e36-afcd-c56a383af21f
+[2026-02-16 22:16:55] CRITICAL | funOferta | ❌ Erro crítico: 'charmap' codec can't encode character '\U0001f4be' in position 0: character maps to <undefined>

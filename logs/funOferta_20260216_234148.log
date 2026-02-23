@@ -1,0 +1,23 @@
+[2026-02-16 23:41:48] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 23:41:48] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 23:41:48] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 23:41:48] INFO     | funOferta | ✅ Modo produção habilitado
+[2026-02-16 23:41:48] INFO     | funOferta | 🔐 Conectando ao Telegram...
+[2026-02-16 23:41:52] INFO     | funOferta | ✅ Conectado e autorizado no Telegram
+[2026-02-16 23:41:52] INFO     | funOferta | 🟢 Todas as validações passaram! Iniciando pipeline...
+[2026-02-16 23:41:52] INFO     | funOferta | [2026-02-16 23:41:52.892670] Iniciando leitura dos canais...
+[2026-02-16 23:41:52] DEBUG    | funOferta | ✓ Cliente Telegram já estava conectado
+[2026-02-16 23:41:52] INFO     | funOferta | 📖 Iniciando leitura de 4 canal(ais)
+[2026-02-16 23:41:52] DEBUG    | funOferta | Resolvendo canal: -1676291214
+[2026-02-16 23:41:54] INFO     | funOferta | 📖 Lendo canal: -1676291214
+[2026-02-16 23:41:56] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-17_00-01-16 (5).jpg
+[2026-02-16 23:41:57] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_23-03-19 (7).jpg
+[2026-02-16 23:41:58] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_22-03-01 (8).jpg
+[2026-02-16 23:41:59] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_21-05-25 (8).jpg
+[2026-02-16 23:42:00] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_20-03-53 (8).jpg
+[2026-02-16 23:42:01] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_19-29-39 (8).jpg
+[2026-02-16 23:42:02] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_19-01-54 (8).jpg
+[2026-02-16 23:42:03] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_18-00-26 (8).jpg
+[2026-02-16 23:42:04] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_17-01-22 (8).jpg
+[2026-02-16 23:42:06] DEBUG    | funOferta | 📥 Downloadada mídia para -1676291214: temp\photo_2026-02-16_16-02-00 (8).jpg
+[2026-02-16 23:42:06] DEBUG    | funOferta | Resolvendo canal: -1184851880

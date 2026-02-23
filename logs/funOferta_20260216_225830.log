@@ -1,0 +1,33 @@
+[2026-02-16 22:58:30] INFO     | funOferta | ============================================================
+[2026-02-16 22:58:30] INFO     | funOferta | 🎯 FUNOFERTA - SISTEMA COMPLETO
+[2026-02-16 22:58:30] INFO     | funOferta | ============================================================
+[2026-02-16 22:58:30] INFO     | funOferta | Iniciado em: 2026-02-16 22:58:30
+[2026-02-16 22:58:30] INFO     | funOferta | 
+[2026-02-16 22:58:30] INFO     | funOferta | Componentes:
+[2026-02-16 22:58:30] INFO     | funOferta |   1. 📖 Pipeline: Lê canais e envia ofertas para aprovação
+[2026-02-16 22:58:30] INFO     | funOferta |   2. 👂 Listener: Aguarda respostas com links de afiliado
+[2026-02-16 22:58:30] INFO     | funOferta | 
+[2026-02-16 22:58:30] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 22:58:30] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 22:58:30] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 22:58:30] INFO     | funOferta | ✅ Modo produção habilitado
+[2026-02-16 22:58:36] CRITICAL | funOferta | ❌ Usuário não autorizado. Execute: py -3 oferta.py para fazer login.
+[2026-02-16 22:58:36] CRITICAL | funOferta | ❌ Erro conectando ao Telegram: Autenticação Telegram necessária
+[2026-02-16 22:58:36] ERROR    | funOferta | ❌ Erro no sistema (tentativa 1/3): Autenticação Telegram necessária
+[2026-02-16 22:58:36] WARNING  | funOferta | ⏳ Reconectando em 5 segundos...
+[2026-02-16 22:58:41] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 22:58:41] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 22:58:41] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 22:58:41] INFO     | funOferta | ✅ Modo produção habilitado
+[2026-02-16 22:58:42] CRITICAL | funOferta | ❌ Usuário não autorizado. Execute: py -3 oferta.py para fazer login.
+[2026-02-16 22:58:42] CRITICAL | funOferta | ❌ Erro conectando ao Telegram: Autenticação Telegram necessária
+[2026-02-16 22:58:42] ERROR    | funOferta | ❌ Erro no sistema (tentativa 2/3): Autenticação Telegram necessária
+[2026-02-16 22:58:42] WARNING  | funOferta | ⏳ Reconectando em 5 segundos...
+[2026-02-16 22:58:47] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 22:58:47] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 22:58:47] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 22:58:47] INFO     | funOferta | ✅ Modo produção habilitado
+[2026-02-16 22:58:49] CRITICAL | funOferta | ❌ Usuário não autorizado. Execute: py -3 oferta.py para fazer login.
+[2026-02-16 22:58:49] CRITICAL | funOferta | ❌ Erro conectando ao Telegram: Autenticação Telegram necessária
+[2026-02-16 22:58:49] ERROR    | funOferta | ❌ Erro no sistema (tentativa 3/3): Autenticação Telegram necessária
+[2026-02-16 22:58:49] ERROR    | funOferta | ❌ Erro crítico: Autenticação Telegram necessária

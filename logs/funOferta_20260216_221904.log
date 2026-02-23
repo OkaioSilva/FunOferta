@@ -1,0 +1,6 @@
+[2026-02-16 22:19:04] INFO     | funOferta | 🔍 Iniciando validação de startup...
+[2026-02-16 22:19:04] INFO     | funOferta | ✅ Diretórios verificados
+[2026-02-16 22:19:04] INFO     | funOferta | ✅ Configuração Telegram verificada
+[2026-02-16 22:19:04] INFO     | funOferta | ✅ Modo produção habilitado
+[2026-02-16 22:19:10] CRITICAL | funOferta | ❌ Erro conectando ao Telegram: database is locked
+[2026-02-16 22:19:10] CRITICAL | funOferta | ❌ Erro crítico: database is locked
